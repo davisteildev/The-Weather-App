@@ -4,7 +4,7 @@ Aplicação web de previsão do tempo com uma interface azul em glassmorphism, a
 
 ## Demonstração
 
-https://davisteil08.github.io/The-Weather-App/
+https://davisteildev.github.io/The-Weather-App/
 
 ## Funcionalidades
 
