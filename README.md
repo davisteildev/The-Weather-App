@@ -39,4 +39,4 @@ O serviço fornece horários locais no fuso da cidade consultada. O app usa esse
 
 ## Autor
 
-Davi Steil · [GitHub](https://github.com/DaviSteil08) · [LinkedIn](https://www.linkedin.com/in/davi-steil-8a3026309)
+Davi Steil · [GitHub](github.com/davisteildev) · [LinkedIn](https://www.linkedin.com/in/davi-steil/)
