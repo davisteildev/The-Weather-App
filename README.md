@@ -26,7 +26,7 @@ HTML5, CSS3, JavaScript, Canvas API, `fetch`, Geolocation API e `localStorage`.
 ## Executar localmente
 
 ```bash
-git clone https://github.com/DaviSteil08/The-Weather-App.git
+git clone https://github.com/davisteildev/The-Weather-App.git
 cd The-Weather-App
 python -m http.server 8000
 ```
